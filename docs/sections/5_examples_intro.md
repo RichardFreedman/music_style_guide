@@ -55,7 +55,8 @@ For **images** try various **Open Access** initiatives, such as that promoted by
 
 ### The Red Zone: Beware of AI and Unattributed Images!
 
-> **Do not use unattributed or unathorized images** downloaded from the internet!  Fakes abound!
+> [!WARNING]
+> **Do not use unattributed or unauthorized images** downloaded from the internet!  Fakes abound!
 
 ### The Parts of an Example, Figure or Media Clip
 
@@ -69,19 +70,3 @@ An example (or figure, audio, video, etc) has four components:
 ### Numbering the Examples
 
 Examples are numbered consecutively regardless of medium (score, audio, or video).
-
------
-
-### Contents of This Guide
-
-- [Referring to Musical Works](1_works.md)
-- [Terminology, Hyphens and Dashes](2_terms.md)
-- [Writing About the Past](3_past.md)
-- [Citing Sources](4_citing_sources.md)
-- [Examples and Fair Use](5_examples_intro.md)
-- [Score Examples](6_score_example.md)
-- [Audio Examples](7_audio_example.md)
-- [Video Examples](8_video_example.md)
-- [Transcriptions and Figures](9_transcriptions_figures.md)
-- [Making Audio and Video Examples with Hijack, Fission, and Camtasia](10_audio_video_tech_guide.md)
-- [Jupyter Notebook Style Guide (Music 255)](11_jupyter_notebook_style_guide.md)

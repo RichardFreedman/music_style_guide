@@ -1,0 +1,57 @@
+site_name: Writing about Music
+site_description: Style guide for formal writing in Tri-Co music courses (Bryn Mawr, Haverford, and Swarthmore Colleges)
+site_author: Richard Freedman
+repo_url: https://github.com/RichardFreedman/music_style_guide
+repo_name: music_style_guide
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - search.highlight
+    - content.action.edit
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - github-callouts        # renders GitHub-style > [!NOTE] alerts as callout boxes
+  - attr_list              # allows { width="..." } on images
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      # GitHub-compatible heading anchors, so "On this page" links work on both GitHub and the site
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+
+nav:
+  - Home: index.md
+  - Writing:
+      - Referring to Musical Works: sections/1_works.md
+      - Terminology, Hyphens and Dashes: sections/2_terms.md
+      - Writing About the Past: sections/3_past.md
+      - Citing Sources: sections/4_citing_sources.md
+  - Examples:
+      - Examples and Fair Use: sections/5_examples_intro.md
+      - Score Examples: sections/6_score_example.md
+      - Audio Examples: sections/7_audio_example.md
+      - Video Examples: sections/8_video_example.md
+      - Figures, Diagrams, and Images: sections/9_figures_diagrams_images.md
+  - Technical Guides:
+      - Making Audio and Video Examples: sections/10_audio_video_tech_guide.md
+      - Jupyter Notebook Style Guide (Music 255): sections/11_jupyter_notebook_style_guide.md

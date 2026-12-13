@@ -4,7 +4,8 @@ The Quiet Reading Room of the Harris Music Library at Haverford College features
 
 **On this page:**
 
-- [Software and Hardware](#software-and-hardware)
+- [A/V Software](#av-software)
+- [A/V Hardware](#av-hardware)
 - [Audio Hijack](#audio-hijack)
 - [Fission](#fission)
 - [Camtasia](#camtasia)
@@ -140,7 +141,7 @@ Normally you will use mp3 files for your examples.  But there are a variety of d
 
 ### Metadata
 
-It is good practice to keep your own notes (a spreadsheet is good) about your music clips--the number and status of them will quickly become overwhelming otherwise. Naming your clips consistently will make things much easier when it comes time to assemble them as examples for an essay or include them in a podcast or Camtasia video.  For example:  **FREEDMAN_229_EX3.mp3**. [See the Music Style Guide](https://github.com/RichardFreedman/music_style_guide/blob/main/sections/7_audio_example.md) for some good suggestions on how to name your examples.
+It is good practice to keep your own notes (a spreadsheet is good) about your music clips--the number and status of them will quickly become overwhelming otherwise. Naming your clips consistently will make things much easier when it comes time to assemble them as examples for an essay or include them in a podcast or Camtasia video.  For example:  **FREEDMAN_229_EX3.mp3**. [See the Music Style Guide](7_audio_example.md) for some good suggestions on how to name your examples.
 
 You can also edit metadata for each clip with Fission.  [Learn more in the manual.](https://rogueamoeba.com/support/manuals/fission/?page=basics)
 
@@ -290,7 +291,7 @@ For audio only export, look under the **File** menu at the top left of your scre
 
 #### Finally:  Respect Fair Use Principles!
 
-Read about [Fair Use](https://github.com/RichardFreedman/music_style_guide/blob/main/sections/5_examples_intro.md).
+Read about [Fair Use](5_examples_intro.md).
 
 ### Key Tutorials from Camtasia
 
@@ -309,19 +310,3 @@ Other helpful tutorials:
 * [Import and Manage Media](https://www.techsmith.com/learn/tutorials/camtasia/import-manage-media/), such as audio files you create with Hijack+Fission
 * [Position Media on the Canvas/Timeline](https://www.techsmith.com/learn/tutorials/camtasia/working-with-the-canvas/)
 * [Remove Narration Mistakes with Trim and Split](https://www.techsmith.com/learn/tutorials/camtasia/remove-mistakes/)
-
------
-
-### Contents of This Guide
-
-- [Referring to Musical Works](1_works.md)
-- [Terminology, Hyphens and Dashes](2_terms.md)
-- [Writing About the Past](3_past.md)
-- [Citing Sources](4_citing_sources.md)
-- [Examples and Fair Use](5_examples_intro.md)
-- [Score Examples](6_score_example.md)
-- [Audio Examples](7_audio_example.md)
-- [Video Examples](8_video_example.md)
-- [Transcriptions and Figures](9_transcriptions_figures.md)
-- [Making Audio and Video Examples with Hijack, Fission, and Camtasia](10_audio_video_tech_guide.md)
-- [Jupyter Notebook Style Guide (Music 255)](11_jupyter_notebook_style_guide.md)

@@ -150,19 +150,3 @@ For information about dates and performers, you can turn to the cover and notes 
 **Liner notes to recordings** are a special case, but are often worth citing for special insights about from the artists, or the nature of the project, or even for scholarly content:
 
 > Marissen, Michael. 2010. Liner Notes to Accompany Johann Sebastian Bach,  _St. Matthew Passion_. Collegium Vocale Gent. Philippe Herreweghe. With Ian Bostridge, Werner Güra, Susan Hamilton, et al. Harmonia Mundi.
-
------
-
-### Contents of This Guide
-
-- [Referring to Musical Works](1_works.md)
-- [Terminology, Hyphens and Dashes](2_terms.md)
-- [Writing About the Past](3_past.md)
-- [Citing Sources](4_citing_sources.md)
-- [Examples and Fair Use](5_examples_intro.md)
-- [Score Examples](6_score_example.md)
-- [Audio Examples](7_audio_example.md)
-- [Video Examples](8_video_example.md)
-- [Transcriptions and Figures](9_transcriptions_figures.md)
-- [Making Audio and Video Examples with Hijack, Fission, and Camtasia](10_audio_video_tech_guide.md)
-- [Jupyter Notebook Style Guide (Music 255)](11_jupyter_notebook_style_guide.md)

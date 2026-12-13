@@ -3,7 +3,7 @@
 
 Last Revised:  February 2024
 
-> This guide is also published as a website on Read the Docs: <https://music-style-guide.readthedocs.io/> *(link active once the project is imported)*
+> This guide is also published as a website: <https://richardfreedman.github.io/music_style_guide/>
 
 ### Introduction 
 
@@ -37,7 +37,7 @@ In particular [Visit the Author-Date examples from the CMS](https://www.chicagom
 
 ### Building the website locally
 
-The site is built with [MkDocs](https://www.mkdocs.org/) and the Material theme. Content lives in `docs/`; navigation is set in `mkdocs.yml`.
+The site is built with [MkDocs](https://www.mkdocs.org/) and the Material theme. Content lives in `docs/`; navigation is set in `mkdocs.yml`. Every push to `main` rebuilds and publishes the site automatically via GitHub Actions (`.github/workflows/deploy-docs.yml`).
 
 ```bash
 conda create -n styleguide python=3.12 -y

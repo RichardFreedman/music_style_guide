@@ -1,7 +1,7 @@
 # Writing about Music 
 # at Bryn Mawr, Haverford, and Swarthmore Colleges
 
-Last Revised:  February 2024
+Last Revised:  December 2026
 
 > This guide is also published as a website: <https://richardfreedman.github.io/music_style_guide/>
 

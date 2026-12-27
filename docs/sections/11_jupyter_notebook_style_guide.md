@@ -4,7 +4,7 @@ Updated November 2026
 
 ## Contents of this Guide
 
-- [Motivation > Implementation > Explanation](#motivation--implementation--explanation)
+- [Motivation > Implementation > Explanation > Documentation](#motivation--implementation--explanation)
 - [Quarto: Publishing Notebooks as HTML or PDF](#quarto-publishing-notebooks-as-html-or-pdf)
 - [Folded Code in Quarto](#folded-code-in-quarto)
 - [The Import Statement: Loading Python Libraries](#the-import-statement-loading-python-libraries)
@@ -19,15 +19,16 @@ Updated November 2026
 - [Tables, Figures and Captions](#tables-figures-and-captions)
 - [Adding a Caption to a Dataframe Table](#adding-a-caption-to-a-dataframe-table)
 - [Caption for a Plotly Express Chart](#caption-for-a-plotly-express-chart)
-- [Bibliography](#bibliography)
+- [Documentation](#documentation)
 
-### Motivation > Implementation > Explanation
+### Motivation > Implementation > Explanation > Documentation
 
 This Style Guide is for **Music 255: Encoding Music**. In it we detail some guidelines that will help you to create Jupyter notebooks that are both functional (containing functional code and useful outputs) and clear (framing code and output with narrative content where you will explain:
 
 - the *motivation* for your work (what questions are you trying to answer, what you expect to discover), 
 - how you *implemented* your plan (how you planned the work, and how you adapted the approach based on the data and tools),
 - how you *explain or interpret* (what you learned, either about the music or the data or the tools)
+- how you *document* the resources used (including traditional critical writings and code resources)
 
 
 ### Quarto: Publishing Notebooks as HTML or PDF
@@ -124,8 +125,7 @@ Headings are indicated with some number of `#` (then a space) before
 your text. Add more `#` for subheadings. See [Quarto MD
 Guide](https://quarto.org/docs/authoring/markdown-basics.html#headings)
 
-Use H1 styles for your **Motivation**, **Implementation** and
-**Explanation** sections of your work. For example:
+Use H1 styles for your **Motivation**, **Implementation**, **Explanation**, and **Documentation** sections of your work. For example:
 
 ``` python
 # Motivation
@@ -402,10 +402,17 @@ gapminder2007.head(10).style.set_caption("Table 1: Life Expectancy and GDP").set
 
 ![alt text](../images/style_chart.png)
 
-### Bibliography
+### Documentation
 
 You will also want to include bibliographical references to any scholarship you consulted in the preparation of your notebook.  For example
 
->Bibliography
+>**Bibliography**
+
 >Abbate, Carolyn. 2004. “Music—Drastic or Gnostic?” *Critical Inquiry*
 30: 505-36.
+
+You should cite code resources (official documentation, or ideas found in Encoding Music tutorials as part of this, too).
+
+For example:
+
+>Groupby techniques shown here are adapted from the Encoding Music Pandas Filter, Find, and Group tutorial.  URL:  https://github.com/RichardFreedman/Encoding_Music/blob/main/01_Tutorials/07_Pandas_Filter_Find_Group.md

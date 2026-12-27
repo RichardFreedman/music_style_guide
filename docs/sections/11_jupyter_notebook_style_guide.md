@@ -405,14 +405,15 @@ gapminder2007.head(10).style.set_caption("Table 1: Life Expectancy and GDP").set
 ### Documentation
 
 You will also want to include bibliographical references to any scholarship you consulted in the preparation of your notebook.  For example
+> ## Documentation
 
 >**Bibliography**
 
 >Abbate, Carolyn. 2004. “Music—Drastic or Gnostic?” *Critical Inquiry*
 30: 505-36.
 
-You should cite code resources (official documentation, or ideas found in Encoding Music tutorials as part of this, too).
+You should cite code resources (official documentation, or ideas found in Encoding Music tutorials as part of this, too). For example:
 
-For example:
+> **Code Resources**
 
 >Groupby techniques shown here are adapted from the Encoding Music Pandas Filter, Find, and Group tutorial.  URL:  https://github.com/RichardFreedman/Encoding_Music/blob/main/01_Tutorials/07_Pandas_Filter_Find_Group.md
